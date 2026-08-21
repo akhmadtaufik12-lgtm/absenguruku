@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg: #111113;
+    --card: #1A1A1C;
+    --card-border: rgba(255, 255, 255, 0.08);
+    --ink: #F8F7F4;
+    --accent: #E58D64;
+  }
+
+  ::selection {
+    background-color: #E58D64;
+    color: #111113;
+  }
+
+  body {
+    background-color: #111113;
+    color: #F8F7F4;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Space Grotesk', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+.font-display {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.label {
+  font-family: 'Space Grotesk', monospace;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: rgba(248, 247, 244, 0.55);
+}
+
+.card {
+  background-color: #1A1A1C;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 6px;
+}
+
+.accent-text {
+  color: #E58D64;
+}
+
+.accent-bg {
+  background-color: #E58D64;
+}
+
+/* Custom dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111113;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2A2E;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3E3E44;
+}

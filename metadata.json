@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Absensi & Jurnal Guru",
+  "description": "Aplikasi Absensi & Jurnal Mengajar Guru, Guru Piket, Pejabat/Staf, dan Presensi Imam Sholat untuk MTs Manba'ul Islam dan SMK YAK 1 dengan rekapitulasi dan cetak laporan resmi.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
